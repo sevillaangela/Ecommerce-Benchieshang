@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> BenchieShang Welcome Page </title>
+    <link rel="stylesheet" href="../styles/welcome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Barre de Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="../assests/pictures/logo.png" alt="logo" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="payment.html">Payment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+
+            <!-- Barre de recherche -->
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button><i class="fa fa-search"></i></button>
+                <button><i class="fa-solid fa-camera"></i></button>
+            </div>
+
+            <!-- Se connecter -->
+            <button class="button-connection" onclick="window.location.href='authentication.html'">
+                <i class="fa-solid fa-user"></i>
+                Sign in
+            </button>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <nav class="hero-nav">
+                <ul class="hero-links">
+                    <li>
+                        <i class="fa-solid fa-layer-group"></i>
+                        <a href="categories.html">Categories</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <a href="cart.html">Cart</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-message"></i>
+                        <a href="messages.html">Messages</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="hello-word">
+                <h1 class="welcome">Welcome to BenchieShang</h1>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- Section Produits -->
+        <section class="slider">
+            <h1 class="title">Our Products</h1>
+            
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect fill='%23f0f0f0' width='400' height='400'/%3E%3Cpath d='M150 200 Q150 150 200 150 Q250 150 250 200 L250 280 Q250 300 230 300 L170 300 Q150 300 150 280 Z' fill='%23D268F3'/%3E%3Cellipse cx='200' cy='150' rx='30' ry='20' fill='%23F48C06'/%3E%3Ctext x='200' y='350' font-size='20' text-anchor='middle' fill='%23999'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Hot sales 2025 heels sandals">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-description">Hot sales 2025 heels sandals designer New summer Heels.</p>
+                        <p class="product-price">3,800 FCFA (HT)</p>
+                        <p class="product-details">Poids: 0.4kg</p>
+                        <p class="product-details">Total: 7,800 FCFA (TTC)</p>
+                        <div class="product-actions">
+                            <button class="buy-btn">Purchase Now</button>
+                            <button class="message-btn">Chat Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect fill='%23f0f0f0' width='400' height='400'/%3E%3Crect x='100' y='100' width='200' height='180' rx='10' fill='%239D4EDD'/%3E%3Crect x='120' y='120' width='160' height='100' fill='%23fff'/%3E%3Crect x='150' y='280' width='100' height='20' rx='10' fill='%23F48C06'/%3E%3Ctext x='200' y='350' font-size='20' text-anchor='middle' fill='%23999'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Designer handbag">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-description">Luxury designer handbag with premium quality leather.</p>
+                        <p class="product-price">12,500 FCFA (HT)</p>
+                        <p class="product-details">Poids: 0.8kg</p>
+                        <p class="product-details">Total: 15,000 FCFA (TTC)</p>
+                        <div class="product-actions">
+                            <button class="buy-btn">Purchase Now</button>
+                            <button class="message-btn">Chat Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect fill='%23f0f0f0' width='400' height='400'/%3E%3Ccircle cx='200' cy='200' r='80' fill='%237B2CBF'/%3E%3Ccircle cx='200' cy='200' r='60' fill='%23fff'/%3E%3Ccircle cx='200' cy='200' r='40' fill='%23F48C06'/%3E%3Ctext x='200' y='350' font-size='20' text-anchor='middle' fill='%23999'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Fashion accessories">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-description">Trendy fashion accessories for all occasions.</p>
+                        <p class="product-price">5,200 FCFA (HT)</p>
+                        <p class="product-details">Poids: 0.2kg</p>
+                        <p class="product-details">Total: 6,500 FCFA (TTC)</p>
+                        <div class="product-actions">
+                            <button class="buy-btn">Purchase Now</button>
+                            <button class="message-btn">Chat Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2025 BenchieShang. All rights reserved.</p>
+    </footer>
+</body>
+</html>
